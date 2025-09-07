@@ -1,0 +1,88 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="css/index.css">
+         <script src="https://kit.fontawesome.com/92d70a2fd8.js" crossorigin="anonymous"></script>
+        <script src="js/index.js"></script>
+    </head>
+    <body>
+    <header>
+        <div class="heading">Go Reader</div>
+        <div class=nav-bar>
+            <nav >
+                <div class="nav-1">
+                    <a href="home.html">
+                    <div class="nav-1-img"><img src="images/icons/home.png"></div>
+                    <div class="nav-1-title">Home</div></a>
+                </div>
+                
+                <div class="nav-2">
+                    <a href="index.html">
+                    <div class="nav-2-img"><img src="images/icons/books.png"></div>
+                    <div class="nav-2-title">Products</div>
+                    </a>
+                </div>
+                
+                <div class="nav-3">
+                    <a href="gallery.html">
+                    <div class="nav-3-img"><img src="images/icons/galler.png"></div>
+                    <div class="nav-3-title">Gallery</div>
+                    </a>
+                </div>
+              <!--  
+                <div class="cart1">
+                    <a href="cart.html">
+                    <div class="cart-img"><img src="images/icons/cart.png"></div>
+                    <div class="cart-title">cart</div>
+                    <div class="cart"><i class="fa-solid fa-cart-shopping"></i><p id="count">0</p></div>
+                    </a>
+                </div>
+-->
+                                       
+            </nav>
+        
+
+        </div>  
+        
+    
+    </header>
+        <main>
+           
+            <div class="container">
+                <div id="root"></div>
+                <div class="sidebar">
+                    <div class="head"><p>My cart</p></div>
+                    <div id="cartItem">Your cart is Empty</div>
+                    <div class="foot">
+                        <h3>Total</h3>
+                        <h2 id="total">$ 0.00</h2>
+                    </div>
+                    <h2>the shipping cost is $5</h2>
+                    <!--<div id="checkout">Your shipping cost is:</div>-->
+                    <button id="checkout" onclick="checkout()">Calculate shipping cost</button>
+                    <br>
+                    
+                    <button class="confirm"><a href = "shipping.html"> Confirm Order</a></button>
+                </div>
+            </div>          
+            
+        </main>
+   <footer>        
+       <div class=newl>
+           <label for="newl">Subscribe to our newsletter today</label>
+           <input type=email id="email" placeholder="Enter your email">           
+        
+        </div>
+        <div class="contact">
+            <div class="contact-title">Get in touch</div>
+            <div class="contact-img"><img src="images/icons/email.png"></div>
+            
+        </div>
+        <div class="follow">
+            <div class="follow-title">Follow us</div>
+            <div class="follow-img"><img src="images/icons/ig.png"></div>
+        
+        </div>
+    </footer>
+    </body>
+
+</html>

@@ -1,0 +1,388 @@
+.heading{
+    font-size: 40px;
+    text-align: center;
+    font-style: oblique;
+}
+
+header{
+    display:flex;
+    flex-direction: column
+}
+
+nav{
+    display:flex;
+    flex-direction: row;
+    margin: 14px 16px;
+    padding: 2px 2px;
+    align-items:stretch;
+    /*background-color: #24425b;*/
+    /*justify-content: left;*/
+}
+.nav-bar{
+    display:flex;
+    flex-direction: row;
+    background-color: #cc0052;
+    border-radius:8px;
+}
+
+.nav-1, .nav-2,.nav-3{
+    margin:14px 16px;
+    padding:6px 30px;
+    font-size: 20px;
+    background-color: #24425b;
+    text-align: center;
+    color:#cccccc;
+    border:4px solid #cccccc;
+    display:flex;
+    flex-direction: row;
+    position:sticky;
+    border-radius: 100px;
+    text-decoration: none;
+    
+}
+.cart{
+     margin:14px 16px;
+    padding:6px 30px;
+    font-size: 20px;
+    background-color: #24425b;
+    text-align: center;
+    color:#cccccc;
+    border:4px solid #cccccc;
+    display:flex;
+    flex-direction: row;
+    position:sticky;
+    border-radius: 100px;
+    
+    
+    
+}
+
+.nav-1-img,.nav-2-img,.nav-3-img,.cart-img img{
+    width:25px;
+}
+
+img{
+    max-height: 100%;
+    max-width: 100%;
+}
+
+footer{
+    display:flex;
+    background-color: #cc0052;
+    border-radius:8px;
+    flex-direction: row;
+    justify-content:space-between;
+    
+    padding:12px 50px;
+}
+.contact-img,.follow-img{
+    width:56px;
+}
+/*
+main{
+    height: 500px;
+    width:1500px;
+    
+}
+*/
+#email{
+    /*border-radius:8px;*/
+    background-color:#24425b;
+    height:35px;
+    max-width:100%;
+    width:200px;
+    border:3px solid #cccccc;
+    color:#cccccc;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.follow,.contact{
+    display:flex;
+    flex-direction: row;
+    
+}
+.follow-title,.contact-title{
+    border:1px solid #cccccc;
+    border-radius:50px;
+    background-color: #24425b;
+    color: #cccccc;
+    margin: 14px 16px;
+    padding: 20px 25px;
+    
+    
+}
+
+.nav-1-title,.nav-2-title,.nav-3-title,.cart-title{
+    text-decoration:none;
+    color: #cccccc;   
+    
+    
+}
+
+a{
+    text-decoration: none;
+}
+
+
+
+
+
+
+ .grid-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* Five equal columns */
+    grid-template-rows: repeat(2, 1fr); /* Three equal rows */
+    gap: 10px; /* Gap between grid items */
+    height: 100vh; /* Full height of the viewport */
+  }
+
+  /* Define styles for the grid items */
+  .grid-item {
+    background-color: #24425b;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    text-align: center;
+    margin:14px 16px;
+    border-radius: 8px;
+  }
+
+  /* Customize sizes for specific grid items */
+.grid-item.large {
+grid-column: span 3; /* Span two columns */
+grid-row: span 2; /* Span two rows */
+position: relative; /* Ensure proper positioning */
+overflow-x:auto; /* Enable horizontal scrolling */
+/*white-space: nowrap;  Prevent wrapping of images */
+}
+
+.grid-item.medium {
+grid-column: span 2; /* Span one column */
+grid-row: span 1; /* Span one row */
+overflow-x:auto;
+position:relative;
+/*white-space: nowrap;*/
+
+
+}
+
+.grid-item.small {
+    grid-column: span 2; /* Span one column */
+    grid-row: span 1; /* Span one row */
+  }
+
+.grid-item.large .book{
+    display:inline-block;
+    
+}
+.grid-item.medium .book{
+    display: inline-block;
+}
+.grid-item.large img{
+    max-width:100%;
+}
+
+.products-books,.products-stat {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* Adjust as needed */
+}
+
+.product {
+    width: 30%; /* Adjust width as needed */
+    margin-bottom: 20px;
+    padding:14px 16px;        
+}
+
+.product img {
+    width: 250px;
+    height: 350px;
+    border-radius: 5px;
+}
+
+.product span {
+    display: block;
+    margin-top: 10px;
+}
+
+.product button {
+    margin-top: 14px 16px;
+    padding:7px 8px;
+    border:2px solid #cccccc;
+    border-radius:8px;
+    background-color: #24425b; 
+    color: #cccccc;
+}
+products h2{
+    align-content: center;
+}
+.remove{
+    margin-top: 14px 16px;
+    padding:7px 8px;
+    border:2px solid #cccccc;
+    border-radius:12px;
+    background-color: #24425b;
+    color: #cccccc;
+}
+
+.shipping{
+    margin-top: 14px 16px;
+    padding:7px 8px;
+    border:2px solid #cccccc;
+    border-radius:12px;
+    background-color: #24425b;
+    color: #cccccc;
+}
+
+
+
+
+
+
+
+
+\** extra style  **/
+a{
+    text-decoration: none;
+    color: #cccccc;
+    font-size:19px;
+    
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 100;
+    
+  }
+
+/**fieldset{
+    background-color:beige;
+    padding: 10px;
+    width:80%;
+    max-width:500px;
+    padding:10px;
+    margin:0 auto;
+}
+
+h3{
+    text-align: center;
+    font-style: oblique;
+}
+
+
+input[type = submit],input[type = reset]{
+    background-color:#cc0052;
+    color: white;
+}**/
+
+
+h1{
+    text-align:center;
+}
+/**
+label.error{
+    color:red;
+    font-size:14px;
+}**/
+
+.slideshow-container {
+  max-width: 800px; /* Set maximum width */
+  margin: 0 auto; /* Center horizontally */
+  position: relative;
+  padding:14px 16px ;
+}
+
+.slide {
+  display: none;
+}
+
+.slide img {
+  display: block;
+  margin: 0 auto; /* Center horizontally */
+  max-width: 100%; /* Ensure image is responsive */
+  height: 400px;
+}
+
+@media screen and (max-width: 800px) {
+  .slideshow-container {
+    width: 90%; /* Set width for smaller screens */
+  }
+}
+
+
+.slide:first-child {
+  display: block; /* Show the first slide initially */
+}
+
+span{
+    font-weight:900;
+}
+p{
+    font-weight:100;
+    font-family:sans-serif;
+    font-size: 12px;
+    
+}
+
+.about-title{
+    font-size: 45px;
+    color:#24425b;
+    text-align: center;
+    font-weight: 800;
+    text-decoration: underline;
+    text-decoration-color: #cc0052;
+}
+.about-desc{
+    font-size:20px;
+    font-family:cursive;
+    align-content: center;
+    margin:14px 16px;
+}
+
+@media screen and (max-width:1000px){
+    header,body,main,.nav-bar{
+        width:100%;
+        
+    }
+    .grid-container{
+         grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+         grid-template-rows: repeat(auto-fit, minmax(150px, 1fr));
+         grid-template-areas: repeat(auto-fit;
+    }
+}
+.grid-item medium h1{
+    font-weight: 400;
+    color: #cccccc;
+    font-size: 48;
+}
+ body {
+    margin: 0;
+    padding: 0;
+    min-height: 1000vh; /* Make sure the body fills the viewport height */
+    position: relative; /* Required for absolute positioning of the footer */
+        }
+
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
+a{
+    color:#eee;
+    text-decoration-color: #cccccc;
+}
+a.mailto-link {
+        color: #ffffff; /* Change to the color you want */
+        text-decoration: none; /* Remove underline if desired */
+    
